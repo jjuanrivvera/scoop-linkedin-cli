@@ -1,12 +1,12 @@
 {
-    "version": "0.1.10",
+    "version": "0.1.11",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/linkedin-cli/releases/download/v0.1.10/linkedin-cli_0.1.10_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/linkedin-cli/releases/download/v0.1.11/linkedin-cli_0.1.11_windows_amd64.zip",
             "bin": [
                 "linkedin.exe"
             ],
-            "hash": "2291c0e04a60061a528b879ebadc888ed4d48b989b6b0b422fdc69d19eb3a6f6"
+            "hash": "8137b905bb5e73b739aa1006efb8d64ff19bd1dbc09014bcd75f535ac8f9f6d5"
         }
     }
 }
